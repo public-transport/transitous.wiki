@@ -11,6 +11,7 @@
 * Be aware of https://github.com/motis-project/motis/issues/433 when testing against the public demo server.
 * There are detail controls for access/egress modes for journeys but not for the transport modes themselves it seems. Think e.g. of D-Ticket users wanting to exclude long distance trains and operators/providers not covered.
 * Times are all specified in UNIX timestamps, how do we translate that back to the corresponding local timezone everywhere?
+* Backward search (ie. searching journey by arrival time) is really backward, ie. `start` and `destination` change their meaning. That's fine, but very different from how other APIs deal with this.
 
 ## Operational Considerations
 
