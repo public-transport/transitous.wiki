@@ -14,6 +14,7 @@
 * Backward search (ie. searching journey by arrival time) is really backward, ie. `start` and `destination` change their meaning. That's fine, but very different from how other APIs deal with this.
 * Only parts of the API are mentioned in the documentation, you can find more by observing the web UI and looking into the protocol `.fbs` files. This includes API for looking up station by geo coordinate and for querying arrivals/departures at a given station, both things KPT/PTE expect/need.
 * Location lookup by geo coordinate needs https://github.com/motis-project/motis/pull/436 for getting correct names.
+* Are there ways to control minimum layover/connection times? Some connections by default are currently extremely ambitious.
 
 ## Operational Considerations
 
