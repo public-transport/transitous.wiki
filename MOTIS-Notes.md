@@ -39,3 +39,4 @@
 ## Routing Issues
 
 * Routing with car parking and footppr as access modes results in an infinite loop in the Swiss dataset.
+* Jonah mentioned excessively long running routing requests on some datasets, those might actually be infinite loops: https://github.com/motis-project/motis/issues/438.
