@@ -15,6 +15,7 @@
 * Only parts of the API are mentioned in the documentation, you can find more by observing the web UI and looking into the protocol `.fbs` files. This includes API for looking up station by geo coordinate and for querying arrivals/departures at a given station, both things KPT/PTE expect/need.
 * Location lookup by geo coordinate needs https://github.com/motis-project/motis/pull/436 for getting correct names.
 * Are there ways to control minimum layover/connection times? Some connections by default are currently extremely ambitious.
+* There's only the bare minimum of GTFS data passed through to clients, things not relevant for routing are omitted (e.g. line colors).
 
 ## Operational Considerations
 
@@ -25,4 +26,16 @@
 ## Data import
 
 * Attempting to import the full European pbf fails even with 100G RAM. What are the limits here, are there any workarounds by doing this in smaller increments for example?
-* GTFS-RT in combination with nigiri as described in https://github.com/motis-project/motis/wiki/Real-Time-Updates fails on loading the `ris` module.
+* GTFS-RT in combination with nigiri as described in https://github.com/motis-project/motis/wiki/Real-Time-Updates fails on loading the `ris` module -> That is just outdated documentation, using the built-in GTFS-RT fetcher from nigiri works just fine without needing extra tooling even.
+* The code indicates support for parkendd compatible parking API, although that seems to be nowhere mentioned in the docs.
+* Importing the Swiss national GBFS feed needs https://github.com/motis-project/motis/pull/437.
+
+## Configuration
+
+* osrm-foot vs ppr: aren't those two providing the same functionality? gbfs depends on osrm-foot so we practically need both for now?
+* what is osrm-bus needed for? is it needed at all given it's not in the demo instance config?
+* there is also a Valhalla module, how does that relate to osrm/ppr? If that's yet another alternative, which one is the one we want/is recommended?
+
+## Routing Issues
+
+* Routing with car parking and footppr as access modes results in an infinite loop in the Swiss dataset.
