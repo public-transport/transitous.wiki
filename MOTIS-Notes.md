@@ -37,8 +37,13 @@
 ## Configuration
 
 * osrm-foot vs ppr: aren't those two providing the same functionality? gbfs depends on osrm-foot so we practically need both for now?
+  * ppr can do profile-based routing and is thus needed for foot routing, osrm-foot is significantly faster and gbfs does many more foot routing requests where profiles/accessibility is of a lesser concern, so those two are practically needed for now.
+  * conceptually both should offer the same API and become interchangeable though
 * what is osrm-bus needed for? is it needed at all given it's not in the demo instance config?
+  * leftover from the deprecated core, not used with nigiri
 * there is also a Valhalla module, how does that relate to osrm/ppr? If that's yet another alternative, which one is the one we want/is recommended?
+  * Valhalla might become an alternative in the future (it also offers profiles), but according to Felix currently doesn't expose 1:1 Dijkstra routing in its API requiring abuse of the table-based routing API.
+* other external routers are also conceptually possible, setups using BRouter as an external bike router exist for example. This could become interesting if any of those allows for efficient incremental updates.
 
 ## Routing Issues
 
