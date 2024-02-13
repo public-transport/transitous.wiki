@@ -20,7 +20,10 @@
 ## Operational Considerations
 
 * Many bundled dependencies, some haven't been updated in a while and potentially interact with hostile data (e.g. Flatbuffers). Is there a security problem?
+  * Updating Flatbuffers is tricky due to extensive modifications (32+64bit parallel builds, swapped required/optional semantics, incompatibilities in newer code generators).
+  * Prevent that Flatbuffer input from the outside ends up being processed anywhere, see https://github.com/public-transport/transitous/issues/8, if necessary add an additional safeguard in `message.cc` for that.
 * Should we expose MOTIS directly or put it behind a Apache/nginx/etc reverse proxy for SSL termination and handling the static content/UI? Would remove the HTTP and SSL parts in MOTIS from direct exposure to hostile input, and potentially give us support for more protocol details (HTTP2, compression, etc) should that be lacking in MOTIS' internal HTTP server.
+  * Uses an Nginx reverse proxy now.
 * Is there support for incremental OSM data updates? The full import process for this is very expensive.
 
 ## Data import
