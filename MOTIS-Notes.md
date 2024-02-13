@@ -16,7 +16,9 @@
 * Only parts of the API are mentioned in the documentation, you can find more by observing the web UI and looking into the protocol `.fbs` files. This includes API for looking up station by geo coordinate and for querying arrivals/departures at a given station, both things KPT/PTE expect/need.
 * Location lookup by geo coordinate needs https://github.com/motis-project/motis/pull/436 for getting correct names.
 * Are there ways to control minimum layover/connection times? Some connections by default are currently extremely ambitious.
+  * Not at this point, but there's other parties interested in this as well.
 * There's only the bare minimum of GTFS data passed through to clients, things not relevant for routing are omitted (e.g. line colors).
+  * There's no technical limitation for this, more fields can be added and are not expected to have a relevant resource/performance impact.
 * Intermodal paths are not included in the initial routing answer but need to be queried separately for each such section.
 * There is currently no option to route without realtime data, which can be interesting for still showing base schedule information for orientation given significant realtime changes. Felix says this is easy to implement though, merely by not passing `nullptr` instead of the realtime table to the routing call.
 * There is no way to see cancelled journeys, and thus no way to see the explanation for the cancellation.
