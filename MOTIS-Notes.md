@@ -11,11 +11,15 @@
 * Be aware of https://github.com/motis-project/motis/issues/433 when testing against the public demo server.
 * There are detail controls for access/egress modes for journeys but not for the transport modes themselves it seems. Think e.g. of D-Ticket users wanting to exclude long distance trains and operators/providers not covered.
 * Times are all specified in UNIX timestamps, how do we translate that back to the corresponding local timezone everywhere?
+  * All times are in UTC offset 0, so need to be converted to/from that accordingly. Timezones for locations are currently not known server-side, although opaquely passing on station timezone information from GTFS could be added eventually.
 * Backward search (ie. searching journey by arrival time) is really backward, ie. `start` and `destination` change their meaning. That's fine, but very different from how other APIs deal with this.
 * Only parts of the API are mentioned in the documentation, you can find more by observing the web UI and looking into the protocol `.fbs` files. This includes API for looking up station by geo coordinate and for querying arrivals/departures at a given station, both things KPT/PTE expect/need.
 * Location lookup by geo coordinate needs https://github.com/motis-project/motis/pull/436 for getting correct names.
 * Are there ways to control minimum layover/connection times? Some connections by default are currently extremely ambitious.
 * There's only the bare minimum of GTFS data passed through to clients, things not relevant for routing are omitted (e.g. line colors).
+* Intermodal paths are not included in the initial routing answer but need to be queried separately for each such section.
+* There is currently no option to route without realtime data, which can be interesting for still showing base schedule information for orientation given significant realtime changes. Felix says this is easy to implement though, merely by not passing `nullptr` instead of the realtime table to the routing call.
+* There is no way to see cancelled journeys, and thus no way to see the explanation for the cancellation.
 
 ## Operational Considerations
 
@@ -25,6 +29,7 @@
 * Should we expose MOTIS directly or put it behind a Apache/nginx/etc reverse proxy for SSL termination and handling the static content/UI? Would remove the HTTP and SSL parts in MOTIS from direct exposure to hostile input, and potentially give us support for more protocol details (HTTP2, compression, etc) should that be lacking in MOTIS' internal HTTP server.
   * Uses an Nginx reverse proxy now.
 * Is there support for incremental OSM data updates? The full import process for this is very expensive.
+  * Not at this point, needs discussion with the OSM upstream projects (OSRM, PPR, Valhalla, etc).
 
 ## Data import
 
