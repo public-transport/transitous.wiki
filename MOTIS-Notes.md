@@ -26,6 +26,10 @@
 ## Data import
 
 * Attempting to import the full European pbf fails even with 100G RAM. What are the limits here, are there any workarounds by doing this in smaller increments for example?
+  * Felix sent us the demo server configuration which should improve memory usage for the ppr and parking import steps. The demo instance manages to complete its 6 country import within a few hours and <= 64G RAM.
+  * Our current failure is the address step though, phase 2 (https://github.com/motis-project/address-typeahead/blob/b6b5e60faac2921f1c0b3813da9c11731a3ca31d/src/extractor.cc#L404), that code looks like it's loading the entire dataset into memory.
+  * Felix suggested looking into doing each import step as an independent operation/run, but given we already fail on the very first step that might not help with the current issue yet.
+  * Felix sees room for optimization in parking by using a lower resolution (detailed foot paths have to be queried separately anyway).
 * GTFS-RT in combination with nigiri as described in https://github.com/motis-project/motis/wiki/Real-Time-Updates fails on loading the `ris` module -> That is just outdated documentation, using the built-in GTFS-RT fetcher from nigiri works just fine without needing extra tooling even.
 * The code indicates support for parkendd compatible parking API, although that seems to be nowhere mentioned in the docs.
 * Importing the Swiss national GBFS feed needs https://github.com/motis-project/motis/pull/437.
