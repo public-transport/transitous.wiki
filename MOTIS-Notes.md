@@ -23,6 +23,7 @@
 * Intermodal paths are not included in the initial routing answer but need to be queried separately for each such section.
 * There is currently no option to route without realtime data, which can be interesting for still showing base schedule information for orientation given significant realtime changes. Felix says this is easy to implement though, merely by not passing `nullptr` instead of the realtime table to the routing call.
 * There is no way to see cancelled journeys, and thus no way to see the explanation for the cancellation.
+* The `attributes`, `free_texts` and `problems` elements of the routing response mentioned in the documentation do not seem to be filled with `nigiri` and/or GTFS.
 
 ## Operational Considerations
 
