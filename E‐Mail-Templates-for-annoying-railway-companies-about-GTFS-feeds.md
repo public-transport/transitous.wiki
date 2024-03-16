@@ -13,3 +13,25 @@ The messages below are examples of previously sent messages. Please remember to 
 > I would be grateful if you could forward this information to the person who is responsible for maintaining the feed.
 >
 > Thank you!
+
+## Feed is missing
+
+> Dear Sir or Madam,   // Replace by hi depending on the vibe of the company
+>
+> I am one of the people working on a free service that allows to find international train and bus connections.
+> We are all volunteers and building the service because so far there wasn't really anything that does what we need.
+>
+> While trying to collect timetables, I wasn't able to find any from your company in a format that I can use.
+> While GTFS is the format that I need in the end, I am happy about anything I can get, and would like to try to convert it.
+> GTFS data is also useful for making your trains available in larger services like Google Maps,
+> so I would be open to share the result and tools in case I can convert your timetable to GTFS.
+>
+> All I would need is the source data that you use for your online timetable.
+> Something like an SQL database export, a CSV / Excel table or ideally GTFS is all that I'd need.
+> 
+> Just in case you want to see that I'll use the data for something useful,
+> you can try an early version of our service on https://routing.spline.de/.
+> 
+> I look forward to hearing from you.
+> 
+> Best Regards,
