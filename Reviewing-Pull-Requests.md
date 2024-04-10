@@ -2,7 +2,7 @@
 
 * CI passes
 * Only files in `feeds/` are modified **or** it's certain that the changes don't do malicious things over network.
-  This is important as would have consequences for Spline (were our stuff is hosted for free), since this is a university network.
+  This is important as would have consequences for Spline (where our stuff is hosted for free), since this is a university network.
 
 ## After merging
 
