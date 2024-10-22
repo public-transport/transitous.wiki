@@ -35,3 +35,18 @@ The messages below are examples of previously sent messages. Please remember to 
 > I look forward to hearing from you.
 > 
 > Best Regards,
+
+## Feed is only available on Google Maps
+
+> Hi,
+
+> I am working on a free and open source service that allows to find international train and bus connections. We are all volunteers and building the service in our free time.
+
+> While trying to collect timetables, I noticed the public transport in your city is available on Google Maps, but I couldn't find the GTFS-feed anywhere.
+
+> Would you be open to sharing the GTFS-feed you share with Google, for example on your website as well?
+> If you don't have a suitable web server to publish it, I'm open to hosting one you can use.
+
+> I look forward to hearing from you.
+
+> Best Regards,
