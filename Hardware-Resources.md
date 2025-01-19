@@ -25,7 +25,7 @@
   - No root access
   - enough NFS storage
   - 400G RAM
-  - can not be used constantly
+  - can not be used constantly, depends on if it is needed by research groups and other students
   - can not be used in an automated way
   - Currently used only for OSM import
   
