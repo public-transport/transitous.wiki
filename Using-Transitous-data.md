@@ -1,11 +1,6 @@
-Our dataset can be synced using rsync or HTTP:
-
-**rsync:**
-```bash
-rsync -ravz --progress routing.spline.de::transitous/*.zip /path/to/dest
-```
+Our dataset can be synced using HTTP:
 
 **HTTP:**
 ```bash
-wget --mirror -l 1 --no-parent https://routing.spline.de/gtfs/
+wget --mirror -l 1 --no-parent --no-directories --accept zip https://routing.spline.de/gtfs/
 ```
