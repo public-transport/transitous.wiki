@@ -24,3 +24,10 @@ The server should now be running the latest MOTIS version.
 
 Feeds are updated automatically every night, by copying the new files from `/var/cache/transitous/out/`.
 A feed update can be manually triggered using `systemctl start motis-update-feeds`.
+
+# Run IO Intensive work without impacting the service too much
+
+```bash
+ionice -u 1002 -c 1
+```
+1002 is the group id of motis, 1 is the realtime scheduling class.
