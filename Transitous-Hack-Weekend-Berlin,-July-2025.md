@@ -42,6 +42,7 @@ Add topics you want to discuss/work on here:
 
 * Legal setup, umbrella organization/foundation.
 * Trip display names (if not already resolved until then)
+* Improvements to the hosting setup (reliability)
 * ...
 
 
