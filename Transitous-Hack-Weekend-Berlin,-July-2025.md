@@ -41,6 +41,7 @@ Please indicate whether you want to participate though, in the [Transitous Matri
 Add topics you want to discuss/work on here:
 
 * Legal setup, umbrella organization/foundation.
+* Trip display names (if not already resolved till then)
 * ...
 
 
