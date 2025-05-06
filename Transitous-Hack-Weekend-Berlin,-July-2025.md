@@ -44,6 +44,7 @@ Add topics you want to discuss/work on here:
 * Trip display names (if not already resolved until then)
 * Improvements to the hosting setup (reliability)
 * Social Media
+* Augmenting/fixing/normalizing GTFS feeds as part of the import pipeline. 
 * ...
 
 
