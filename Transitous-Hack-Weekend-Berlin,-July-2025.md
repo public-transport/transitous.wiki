@@ -2,7 +2,7 @@
 
 ## When
 
-Start: Friday, 2025-07-11, ca. 15:00, following the "DELFI Family & Friends Day", which is supposed to end at around 14:30 and is about a 15 min walk way.
+Start: Friday, 2025-07-11, ca. 15:00, following the [DELFI Family & Friends Day](https://www.delfi.de/de/aktuelles/), which is supposed to end at around 14:30 and is about a 15 min walk way.
 
 End: Sunday, 2025-07-13, ca. 14:30. We have a hard limit there as there's another event in the same venue starting at 15:00.
 
