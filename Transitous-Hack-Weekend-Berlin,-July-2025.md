@@ -35,6 +35,7 @@ Please indicate whether you want to participate though, in the [Transitous Matri
 * Robin
 * Tobias
 * Volker (@vkrause)
+* Max (@1Maxnet1)
 
 ## Timeline
 
