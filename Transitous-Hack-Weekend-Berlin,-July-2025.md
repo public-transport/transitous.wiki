@@ -36,6 +36,12 @@ Please indicate whether you want to participate though, in the [Transitous Matri
 * Tobias
 * Volker (@vkrause)
 
+## Timeline
+
+* Friday: start at 15:00, dinner tbd
+* Saturday: start at 09:00, lunch tbd, dinner tbd
+* Sunday: start at 09:00, lunch tbd, end at 14:30
+
 ## Topics
 
 Add topics you want to discuss/work on here:
