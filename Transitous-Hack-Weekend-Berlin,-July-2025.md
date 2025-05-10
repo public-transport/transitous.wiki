@@ -51,7 +51,8 @@ Add topics you want to discuss/work on here:
 * Trip display names (if not already resolved until then)
 * Improvements to the hosting setup (reliability)
 * Social Media
-* Augmenting/fixing/normalizing GTFS feeds as part of the import pipeline. 
+* Augmenting/fixing/normalizing GTFS feeds as part of the import pipeline.
+* Do we need an API/service usage policy? (examples: https://operations.osmfoundation.org/policies/tiles/, https://operations.osmfoundation.org/policies/nominatim/, https://operations.osmfoundation.org/policies/api/, https://www.mediawiki.org/wiki/API:Etiquette)
 * ...
 
 
