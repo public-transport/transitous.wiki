@@ -10,7 +10,7 @@
 - "vm-motis"
   - 70G RAM
   - 1T SATA storage
-  - Runs MOTIS 1 instance, supposed to run a backup / staging MOTIS 2 instance in the future
+  - Runs https://staging.api.transitour.org
 
 - "vm-motis-import"
   - 1G RAM
