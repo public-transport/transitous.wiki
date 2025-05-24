@@ -13,11 +13,10 @@
   - Runs MOTIS 1 instance, supposed to run a backup / staging MOTIS 2 instance in the future
 
 - "vm-motis-import"
-  - 50G RAM
-  - 200G HDD storage
+  - 1G RAM
+  - 20G HDD storage
   - Runs https://routing-import.spline.de
-  - Used to fetch and import GTFS files daily
-  - Not enough resources to import OSM
+  - Web interface for import process
 
 ## Shared Servers
 
