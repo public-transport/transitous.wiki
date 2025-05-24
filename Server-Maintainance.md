@@ -1,13 +1,12 @@
 # MOTIS updates
 
-
-Disclaimer: The following steps work for the general case in which OSM-based imported data has not become incompatible.
-If one of (osr, adr, tiles) has received incompatible changes, motis will fail to start with an error message.
+Deploy new MOTIS versions on staging first!
 
 MOTIS updates require the imported timetable to be rebuilt.
 If this doesn't happen on the CI, MOTIS may fail to start, which increases the downtime.
 If done in the following order, that should not happen:
 
+* Update `.woodpecker/motis-release.yaml` to build the version you want to deploy.
 * Run `systemctl disable motis-update-feeds.timer` and `systemctl stop motis-update-feeds.timer` on the server, so MOTIS doesn't try to start off a newer version of the cache that it can't handle.
 * Update `ci/container/Containerfile` locally
   * `podman build -t ghcr.io/public-transport/transitous/import:latest .`
