@@ -8,11 +8,14 @@ MOTIS updates require the imported timetable to be rebuilt.
 If this doesn't happen on the CI, MOTIS may fail to start, which increases the downtime.
 If done in the following order, that should not happen:
 
-* Run `systemctl disable motis-update-feeds.timer` on the server, so MOTIS doesn't try to start off a newer version of the cache that it can't handle.
+* Run `systemctl disable motis-update-feeds.timer` and `systemctl stop motis-update-feeds.timer` on the server, so MOTIS doesn't try to start off a newer version of the cache that it can't handle.
 * Update `ci/container/Containerfile` locally
   * `podman build -t ghcr.io/public-transport/transitous/import:latest .`
   * `podman push ghcr.io/public-transport/transitous/import:latest`
   * Commit and push the changes to the Containerfile
+  * If needed, manually import OSM from inside the docker image `docker run -it -v /var/cache/transitous/:/var/cache/transitous/ ghcr.io/public-transport/transitous/import`
+     * Stop woodpecker-agent so this won't be interrupted
+     * Start it again afterwards
   * Manually start the daily-import cron job on routing-import.spline.de
 * Once it has finished, update `ansible/roles/motis/tasks/main.yml`
 * Run `ansible-playbook -i hosts motis.yml` in the ansible directory.
