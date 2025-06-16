@@ -38,6 +38,7 @@ Please indicate whether you want to participate though, in the [Transitous Matri
 * Max (@1Maxnet1)
 * Frank
 * Michael
+* Lars (partially)
 
 ## Timeline
 
