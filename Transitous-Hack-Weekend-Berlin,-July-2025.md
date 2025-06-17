@@ -39,6 +39,7 @@ Please indicate whether you want to participate though, in the [Transitous Matri
 * Frank
 * Michael
 * Lars (partially)
+* kat
 
 ## Timeline
 
