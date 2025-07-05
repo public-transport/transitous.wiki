@@ -40,6 +40,7 @@ Please indicate whether you want to participate though, in the [Transitous Matri
 * Michael
 * Lars (partially)
 * kat
+* lach-anonym
 
 ## Timeline
 
