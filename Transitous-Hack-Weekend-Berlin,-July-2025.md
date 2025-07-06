@@ -33,7 +33,6 @@ Please indicate whether you want to participate though, in the [Transitous Matri
 * Felix
 * Jonah
 * Robin
-* Tobias
 * Volker (@vkrause)
 * Max (@1Maxnet1)
 * Frank
