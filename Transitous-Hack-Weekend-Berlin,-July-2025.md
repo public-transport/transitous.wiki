@@ -41,6 +41,7 @@ Please indicate whether you want to participate though, in the [Transitous Matri
 * kat
 * lach-anonym
 * Jannis (@derhuerst)
+* Theo
 
 ## Timeline
 
