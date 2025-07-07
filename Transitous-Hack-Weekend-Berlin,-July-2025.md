@@ -34,7 +34,7 @@ Please indicate whether you want to participate though, in the [Transitous Matri
 * Jonah
 * Robin
 * Volker (@vkrause)
-* Max (@1Maxnet1)
+* Max (@1Maxnet1) (partially)
 * Frank
 * Michael
 * Lars (partially)
