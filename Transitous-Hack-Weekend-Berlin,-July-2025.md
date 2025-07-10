@@ -43,6 +43,7 @@ Please indicate whether you want to participate though, in the [Transitous Matri
 * Jannis (@derhuerst)
 * Theo
 * Holger
+* Amélie 
 
 ## Timeline
 
