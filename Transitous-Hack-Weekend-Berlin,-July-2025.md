@@ -66,5 +66,7 @@ Add topics you want to discuss/work on here:
 
 ## Notes
 
+Pad with notes: padlite.spline.de/p/transitous-hack-weekend
+
 Document what we did here:
 * ...
