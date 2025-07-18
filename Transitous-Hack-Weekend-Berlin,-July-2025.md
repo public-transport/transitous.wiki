@@ -314,3 +314,15 @@ Something like that would be nice, both as infrastructure for enduser UIs, as we
 
 
 Pad with notes: https://padlite.spline.de/p/transitous-hack-weekend
+
+## Photos
+
+CC0-1.0
+
+![17875](https://github.com/user-attachments/assets/3daedb22-563d-424e-97f9-6034f95a864a)
+
+![17876](https://github.com/user-attachments/assets/a3fa2a43-da76-4950-a9ba-32b33897eaad)
+
+![17877](https://github.com/user-attachments/assets/ca6a3e35-3395-4f6e-9257-1caccab090c0)
+
+
