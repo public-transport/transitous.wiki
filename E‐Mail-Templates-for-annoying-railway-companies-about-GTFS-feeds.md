@@ -56,4 +56,5 @@ The messages below are examples of previously sent messages. Please remember to 
 * LTG Link - friendly reply, but no data
 * European Sleeper - no reply
 * Podgorica public transport operator - no reply
-* Ukrzaliznytsya - awaiting reply
+* Ukrzaliznytsya - no reply
+* EasyWay - awaiting reply
