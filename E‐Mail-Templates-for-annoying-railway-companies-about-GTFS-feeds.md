@@ -57,4 +57,9 @@ The messages below are examples of previously sent messages. Please remember to 
 * European Sleeper - no reply
 * Podgorica public transport operator - no reply
 * Ukrzaliznytsya - no reply
-* EasyWay - awaiting reply
+* EasyWay - no reply
+
+## TODO
+
+* Lithuanian NAP: https://maps.eismoinfo.lt/portal/apps/sites/#/npp
+* Ukrzaliznytsya tech people: https://gioc.uz.gov.ua/contacts
