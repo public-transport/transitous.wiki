@@ -31,6 +31,7 @@ Please indicate whether you want to participate in the [Transitous Matrix channe
 * Robin
 * Volker
 * Sebastian (Friday only)
+* networkException (Saturday/Sunday)
 * ...
 
 ## Topics
