@@ -27,7 +27,7 @@ Please indicate whether you want to participate in the [Transitous Matrix channe
 ## Attendees
 * Felix
 * Jannis
-* Jonah
+* ~~Jonah~~
 * Robin
 * Volker
 * Sebastian (Friday only)
