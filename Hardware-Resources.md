@@ -10,7 +10,7 @@
 - "vm-motis"
   - 70G RAM
   - 1T SATA storage
-  - Runs https://staging.api.transitour.org
+  - Runs https://staging.api.transitous.org
 
 - "vm-motis-import"
   - 1G RAM
