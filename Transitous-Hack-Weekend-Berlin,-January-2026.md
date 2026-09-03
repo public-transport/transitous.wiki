@@ -134,8 +134,8 @@ Please indicate whether you want to participate in the [Transitous Matrix channe
 
 #### comparison of GTFS-RT -> GTFS matching between MOTIS and Jannis' implementation
 * done by Robin and Jannis
-* [gtfs-rt-metrics-service]([https://github.com/OpenDataVBB/gtfs-rt-metrics-service)](https://github.com/OpenDataVBB/gtfs-rt-metrics-service)) vs MOTIS, with Flix(bus) GTFS/GTFS-RT data
-* after dodging loads of edge cases (and [a bug in the GTFS-RT feed]([https://github.com/public-transport/transitous/pull/1511#issuecomment-3733431317))](https://github.com/public-transport/transitous/pull/1511#issuecomment-3733431317))) and understanding some historical design decisions in [MOTIS' railviz code]([https://github.com/motis-project/motis/blob/4f8913eb800b2598232a7e85f6b9383c477cdfd3/src/railviz.cc)](https://github.com/motis-project/motis/blob/4f8913eb800b2598232a7e85f6b9383c477cdfd3/src/railviz.cc)), we eventually discovered that the computed RT coverage metrics are equal 🎉
+* [gtfs-rt-metrics-service](https://github.com/OpenDataVBB/gtfs-rt-metrics-service) vs MOTIS, with Flix(bus) GTFS/GTFS-RT data
+* after dodging loads of edge cases (and [a bug in the GTFS-RT feed](https://github.com/public-transport/transitous/pull/1511#issuecomment-3733431317) and understanding some historical design decisions in [MOTIS' railviz code](https://github.com/motis-project/motis/blob/4f8913eb800b2598232a7e85f6b9383c477cdfd3/src/railviz.cc)), we eventually discovered that the computed RT coverage metrics are equal 🎉
 
 #### Code of Conduct
 * copy one from elsewhere (e.g. MOTIS or KDE)
