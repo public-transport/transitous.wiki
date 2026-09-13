@@ -4,19 +4,8 @@
 
 Oct 6-9 in Bern, Switzerland, see https://open-transport.org for details. Attendance is free but requires registration.
 
-## Who's going to attend?
+## Topics, Notes, etc
 
-* Volker
-* ...
+**Pad: https://annuel.framapad.org/p/transitous-otcc-2026-ani9**
 
-## Topics for the hack days
-
-* Integrating elevator realtime data for DE and CH
-* Citybikes <-> Transitous integration
-* Meta-stations, https://github.com/public-transport/transitous/pull/1976
-* Schedule data augmentation from Wikidata
-* ...
-
-## Notes
-
-TODO
+Will be persisted here after the event.
