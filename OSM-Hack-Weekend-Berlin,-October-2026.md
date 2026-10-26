@@ -61,6 +61,7 @@ https://gerrit.wikimedia.org/r/plugins/gitiles/operations/puppet/%2B/refs/heads/
 * This would already provide a basis for augmenting data from OSM, including Wikidata ids taken from OSM.
 * For the Wikidata part, a possible idea would be to generate a pseudo-GTFS feed from it, which is then consumed by MOTIS in addtion. This keeps the translation from the quite different Wikidata data model to the GTFS-based one of MOTIS separate and might allow reusing existing loading and merging infrastructure in MOTIS.
 This would start with agency, routes and translations.
+* Post-event update: The same pseudo GTFS idea could actually be used for OSM as well: Write an external (osmium based?) script that transforms a planet pbf to a pseudo GTFS, incl. pseudo stop_times.txt with dummy times. This GTFS can then be imported with few tweaks into MOTIS. Second benefit: The exact same process can be used for having MOTIS (and also pfaedle?) calculate shapes based on this pseudo GTFS, in order to help other consumers with the reduced wayless route relations (see above). Only some shape export (GTFS again, GeoJSON, GeoParquet, or OSM patch) would be needed in MOTIS.
 
 ### Event Planning
 
