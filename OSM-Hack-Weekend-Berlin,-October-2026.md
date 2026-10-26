@@ -99,6 +99,7 @@ Upcoming events that might be interesting to attend:
 ### Misc
 
 * There's supposedly an Italo NeTEx feed, we should try to integrate that.
+* We now have https://mirror.transitous.org/mapterhorn/ and https://api.transitous.org is using our self hosted Mapterhorn tiles for hillshades.
 
 
 Pad for the entire event: https://pad.lorenz.lu/hackweekend-2026-10-berlin (in German)
