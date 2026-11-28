@@ -21,3 +21,55 @@
 ## Next step
 
 - send reminder in case nothing happens
+
+
+# Mail templates
+
+## National Access Point
+
+```
+Hi,
+
+
+today I was looking for the timetable data of <relevant company> in GTFS or NeTEx format, but was not able to find it on the national access point.
+
+Do you know if I just missed the relevant files, or whether it is really missing?
+
+Thanks in advance for your help.
+
+
+Kind regards,
+
+<Your Name>
+```
+
+## Ministry of Transport
+```
+Dear <responsible employee / something team>,
+
+
+I hope this matter falls within your area of responsibility. If not, I would be grateful if you could forward my email to the relevant people.
+
+As I understand it, <relevant company> timetable data should be available in NeTEx format on the National Access Point (https://visimarsrutai.lt/netex/).
+
+When I inquired about this at the National Access Point, I received the following information:
+
+"<Insert NAP response>"
+
+Unfortunately, the situation does not appear to have improved in the meantime.
+
+My understanding of Commission Delegated Regulation (EU) 2017/1926 and Commission Delegated Regulation (EU) 2024/490 is that the data should have been provided by 1 December 2019 at the latest. <Note: This is the deadline for static data>
+
+Unless I have overlooked a relevant provision or exception, I am concerned that <relevant company> may not be complying with the applicable legislation.
+
+I would be very grateful if you could look into this matter and clarify whether <relevant company> is meeting its obligations regarding timetable data publication. If necessary, I would also appreciate it if you could remind the responsible parties of the importance of making this data available.
+
+I would be grateful if you could confirm receipt of this email.
+
+Thank you very much for your time and assistance.
+
+
+Best regards,
+
+<Your Name>
+```
