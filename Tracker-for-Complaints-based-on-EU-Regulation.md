@@ -22,6 +22,15 @@
 
 - send reminder in case nothing happens
 
+# Romanian Railways
+
+## Log
+
+- asked NAP about more regular updates and realtime information
+
+## Next step
+
+- complain to relevant authority
 
 # Mail templates
 
