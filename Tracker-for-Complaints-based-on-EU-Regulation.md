@@ -60,7 +60,7 @@ Unfortunately, the situation does not appear to have improved in the meantime.
 
 My understanding of Commission Delegated Regulation (EU) 2017/1926 and Commission Delegated Regulation (EU) 2024/490 is that the data should have been provided by 1 December 2019 at the latest. <Note: This is the deadline for static data>
 
-Unless I have overlooked a relevant provision or exception, I am concerned that <relevant company> may not be complying with the applicable legislation.
+Unless I missed a relevant provision or exception, I am concerned that <relevant company> may not be complying with the applicable legislation.
 
 I would be very grateful if you could look into this matter and clarify whether <relevant company> is meeting its obligations regarding timetable data publication. If necessary, I would also appreciate it if you could remind the responsible parties of the importance of making this data available.
 
