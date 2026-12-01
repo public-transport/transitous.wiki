@@ -2,6 +2,7 @@ https://napcore.eu/programme-2026/
 
 Some subjective impressions...
 
+* 16th Dec RAIL stakeholder workshop may be interesting to join if possible?
 * https://regions-and-cities.ec.europa.eu/cities-portal/eu-initiatives-cities/transport-poverty-hub_en sounded interesting (but behind login), uses NAP data, might benefit from Transitous data and archives -> contact established
 * Timo Hoffmann/napcore team would be interested in feedback/input for next NAPCORE/etc. funding round (but I doubt that anything from us would fit there)
 * DCAT-AP is growing
