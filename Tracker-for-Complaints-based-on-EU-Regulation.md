@@ -27,6 +27,7 @@
 ## Log
 
 - asked NAP about more regular updates and realtime information
+- asked at Strategic Projects, Project Monitoring and Private Public Partnership Directorate of Ministry of Transport and Infrastructure
 
 ## Next step
 
